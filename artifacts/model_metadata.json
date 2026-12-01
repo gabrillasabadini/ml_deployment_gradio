@@ -1,0 +1,24 @@
+{
+  "model_name": "iris_rf_pipeline",
+  "version": "2.0.0",
+  "trained_at_utc": "2026-12-01T08:33:01.377159+00:00",
+  "sklearn_version": "1.9.1",
+  "artifact_sha256": "fc2a76a59c500b4c9a995cbc0b3364476f976a0dabb6c562a2d3c0eaa2eb0185",
+  "metrics": {
+    "test_accuracy": 0.9333
+  },
+  "schema": {
+    "n_features": 4,
+    "feature_names": [
+      "sepal length (cm)",
+      "sepal width (cm)",
+      "petal length (cm)",
+      "petal width (cm)"
+    ],
+    "target_names": [
+      "setosa",
+      "versicolor",
+      "virginica"
+    ]
+  }
+}

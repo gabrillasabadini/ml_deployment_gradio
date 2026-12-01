@@ -1,0 +1,22 @@
+service:
+  name: "Iris-Net MLOps & LLM Explainer"
+  version: "2.0.0"
+  log_file: "logs/service_telemetry.log"
+  max_queue_size: 16
+
+ml_serving:
+  artifact_path: "artifacts/iris_pipeline.joblib"
+  metadata_path: "artifacts/model_metadata.json"
+  confidence_threshold: 0.65
+  expected_feature_count: 4
+
+llm_serving:
+  # Modes: "mock" (offline classroom simulator), "ollama" (local), or "openai" (cloud)
+  mode: "mock"
+  base_url: "http://localhost:11434/v1"
+  model_name: "gpt-4o-mini"
+  max_tokens: 250
+  temperature: 0.2
+  pricing_per_1m_tokens:
+    gpt-4o-mini: { input: 0.15, output: 0.60 }
+    gpt-4o: { input: 2.50, output: 10.00 }
